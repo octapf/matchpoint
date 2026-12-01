@@ -21,6 +21,13 @@ const WEATHER_DEFAULT_LON = parseFloat(process.env.EXPO_PUBLIC_WEATHER_DEFAULT_L
  */
 const GOOGLE_MAPS_API_KEY = process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY || '';
 
+/** Public website (privacy policy, account deletion). Not the invite host above (no DNS yet for invites there). */
+const SITE_URL = 'https://matchpoint.frangipani.dev';
+
+/** Contact email for privacy / account deletion requests. */
+// TODO: definir mail propio del producto (hoy hola@miralab.ar, de Miralab)
+export const CONTACT_EMAIL = 'hola@miralab.ar';
+
 export const config = {
   api: {
     baseUrl: API_URL,
@@ -42,6 +49,14 @@ export const config = {
     /** Native: Places autocomplete + Geocoding validation + Android Maps SDK when set. Web search still uses OSM (Places REST is not callable from browsers without a backend). */
     mapsApiKey: GOOGLE_MAPS_API_KEY,
     mapsConfigured: !!GOOGLE_MAPS_API_KEY,
+  },
+  legal: {
+    siteUrl: SITE_URL,
+    contactEmail: CONTACT_EMAIL,
+    /** Spanish page for `es`, English for any other UI language. */
+    privacyUrl: (lang?: string) => `${SITE_URL}${lang?.startsWith('es') ? '' : '/en'}/privacy`,
+    deleteAccountUrl: (lang?: string) =>
+      `${SITE_URL}${lang?.startsWith('es') ? '' : '/en'}/delete-account`,
   },
   invite: {
     baseUrl: INVITE_BASE_URL,

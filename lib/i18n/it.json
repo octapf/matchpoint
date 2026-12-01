@@ -394,7 +394,7 @@
     "firstNamePlaceholder": "Il tuo nome",
     "lastNamePlaceholder": "Il tuo cognome",
     "usernamePlaceholder": "es. tavo_spiaggia",
-    "matchpointBy": "Matchpoint by Miralab",
+    "matchpointBy": "Matchpoint",
     "openAdmin": "Pannello admin",
     "myData": "I miei dati",
     "phoneVisibleLabel": "Mostra telefono sul profilo",
@@ -841,7 +841,7 @@
     "tagline": "Tornei di beach volley"
   },
   "footer": {
-    "copyright": "© 2026 Miralab"
+    "copyright": "© 2026 Matchpoint"
   },
   "settings": {
     "language": "Lingua",

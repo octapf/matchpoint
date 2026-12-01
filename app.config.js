@@ -51,6 +51,24 @@ module.exports = {
           ],
           category: ['BROWSABLE', 'DEFAULT'],
         },
+        /**
+         * New public domain. Kept in its own filter WITHOUT autoVerify until
+         * https://matchpoint.frangipani.dev/.well-known/assetlinks.json is served: on Android 11 and
+         * lower an unverifiable autoVerify host would break verification of matchpoint.miralab.ar too.
+         * Once DNS + assetlinks are live, move this host into the filter above.
+         */
+        {
+          action: 'VIEW',
+          autoVerify: false,
+          data: [
+            {
+              scheme: 'https',
+              host: 'matchpoint.frangipani.dev',
+              pathPrefix: '/t',
+            },
+          ],
+          category: ['BROWSABLE', 'DEFAULT'],
+        },
       ],
       adaptiveIcon: {
         backgroundColor: '#2b2b33',

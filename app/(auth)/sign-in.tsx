@@ -24,7 +24,7 @@ import type { User } from '@/types';
 import { useTheme } from '@/lib/theme/useTheme';
 
 export default function SignInScreen() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { tokens } = useTheme();
   const router = useRouter();
   const { redirect } = useLocalSearchParams<{ redirect?: string }>();
@@ -207,7 +207,7 @@ export default function SignInScreen() {
         </Pressable>
 
         {/* Terms */}
-        <Pressable onPress={() => Linking.openURL('https://miralab.ar/es/matchpoint/privacy')}>
+        <Pressable onPress={() => Linking.openURL(config.legal.privacyUrl(i18n.locale))}>
           <Text style={styles.termsText}>{t('auth.termsAndConditions')}</Text>
         </Pressable>
 

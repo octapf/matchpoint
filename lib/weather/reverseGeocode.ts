@@ -22,7 +22,7 @@ export async function fetchLocationAreaName(
 
     const res = await fetch(url.toString(), {
       headers: {
-        'User-Agent': 'Matchpoint/1.0 (weather; https://matchpoint.miralab.ar)',
+        'User-Agent': 'Matchpoint/1.0 (weather; https://matchpoint.frangipani.dev)',
         'Accept-Language': acceptLang,
       },
     });

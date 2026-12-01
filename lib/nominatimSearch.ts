@@ -7,7 +7,7 @@ import type { PhotonFeature, PhotonSearchBias } from '@/lib/photonGeocode';
 
 const NOMINATIM = 'https://nominatim.openstreetmap.org/search';
 
-const UA = 'Matchpoint/1.0 (venue search; https://matchpoint.miralab.ar)';
+const UA = 'Matchpoint/1.0 (venue search; https://matchpoint.frangipani.dev)';
 
 type NominatimItem = {
   place_id: number;

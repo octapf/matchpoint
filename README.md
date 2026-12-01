@@ -2,8 +2,6 @@
 
 Beach volleyball tournament app for **Android**, published on [Google Play](https://play.google.com/store/apps/details?id=com.miralab.matchpoint). Organizers create invite-only tournaments; players join via links, form **2-person teams**, and manage entries. Includes **Google** and **email** authentication.
 
-**By [Miralab](https://miralab.ar)**
-
 [![CI](https://github.com/miralab-ar/matchpoint/actions/workflows/ci.yml/badge.svg)](https://github.com/miralab-ar/matchpoint/actions/workflows/ci.yml)
 
 ---
@@ -134,4 +132,6 @@ Play submission uses a **service account JSON** path in `eas.json`; keep that fi
 
 ## License
 
-© Miralab. All rights reserved.
+© Matchpoint. All rights reserved.
+
+Privacy policy: https://matchpoint.frangipani.dev/privacy · Account deletion: https://matchpoint.frangipani.dev/delete-account

@@ -24,17 +24,17 @@ function copy(lang: OgLang) {
   const c = {
     en: {
       suffix: ' · Matchpoint',
-      fallbackDesc: 'Join tournaments, form teams, and compete. By Miralab.',
+      fallbackDesc: 'Join tournaments, form teams, and compete.',
       unknownTournament: 'Matchpoint - Beach Volleyball Tournaments',
     },
     es: {
       suffix: ' · Matchpoint',
-      fallbackDesc: 'Únete a torneos, forma equipos y compite. Por Miralab.',
+      fallbackDesc: 'Únete a torneos, forma equipos y compite.',
       unknownTournament: 'Matchpoint - Torneos de vóley playa',
     },
     it: {
       suffix: ' · Matchpoint',
-      fallbackDesc: 'Partecipa ai tornei, forma squadre e gareggia. Di Miralab.',
+      fallbackDesc: 'Partecipa ai tornei, forma squadre e gareggia.',
       unknownTournament: 'Matchpoint - Tornei di beach volley',
     },
   };

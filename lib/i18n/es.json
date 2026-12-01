@@ -394,7 +394,7 @@
     "firstNamePlaceholder": "Tu nombre",
     "lastNamePlaceholder": "Tu apellido",
     "usernamePlaceholder": "ej. tavo_playa",
-    "matchpointBy": "Matchpoint por Miralab",
+    "matchpointBy": "Matchpoint",
     "openAdmin": "Panel de administración",
     "myData": "Mis datos",
     "phoneVisibleLabel": "Mostrar teléfono en el perfil",
@@ -841,7 +841,7 @@
     "tagline": "Torneos de vóley playa"
   },
   "footer": {
-    "copyright": "© 2026 Miralab"
+    "copyright": "© 2026 Matchpoint"
   },
   "settings": {
     "language": "Idioma",

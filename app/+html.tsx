@@ -25,7 +25,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <meta property="og:url" content={`${origin}/`} />
         <meta property="og:site_name" content="Matchpoint" />
         <meta property="og:title" content="Matchpoint - Beach Volleyball Tournaments" />
-        <meta property="og:description" content="Join tournaments, form teams, and compete. By Miralab." />
+        <meta property="og:description" content="Join tournaments, form teams, and compete." />
         <meta property="og:image" content={`${origin}/og-image.png`} />
         {fbAppId ? <meta property="fb:app_id" content={fbAppId} /> : null}
         <meta property="og:image:width" content="1024" />
@@ -34,7 +34,7 @@ export default function Root({ children }: { children: React.ReactNode }) {
         <meta property="og:image:alt" content="Matchpoint" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Matchpoint - Beach Volleyball Tournaments" />
-        <meta name="twitter:description" content="Join tournaments, form teams, and compete. By Miralab." />
+        <meta name="twitter:description" content="Join tournaments, form teams, and compete." />
         <meta name="twitter:image" content={`${origin}/og-image.png`} />
 
         {/* 

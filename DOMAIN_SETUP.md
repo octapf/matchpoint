@@ -1,5 +1,17 @@
 # Configuración del dominio matchpoint.miralab.ar
 
+> **Migración en curso a `matchpoint.frangipani.dev` (12/2026).** El dominio público nuevo es
+> `https://matchpoint.frangipani.dev` (privacidad en `/privacy`, borrado de cuenta en `/delete-account`,
+> en la web `matchpoint-web`). Mientras no tenga DNS, los links de invitación (`EXPO_PUBLIC_INVITE_BASE_URL`,
+> origin de `expo-router`) y el App Link verificado siguen en `matchpoint.miralab.ar`. `app.config.js` ya declara
+> `matchpoint.frangipani.dev` en un intent filter aparte, sin `autoVerify`. Pasos cuando haya DNS:
+> 1. Agregar el dominio en Vercel y servir `/.well-known/assetlinks.json` también ahí.
+> 2. Mover el host nuevo al intent filter con `autoVerify: true` y hacer un build nuevo.
+> 3. Cambiar `EXPO_PUBLIC_INVITE_BASE_URL` y el `origin` de `expo-router`; dejar `matchpoint.miralab.ar`
+>    redirigiendo mientras circulen links viejos.
+>
+> El resto de este documento describe la configuración actual en `matchpoint.miralab.ar`.
+
 Según el plan del proyecto, estos son los pasos pendientes en **matchpoint.miralab.ar**.
 
 ---

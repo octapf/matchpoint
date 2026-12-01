@@ -2,7 +2,7 @@
 
 Guía corta para que la app y la web (`matchpoint-web`) se vean y se comporten igual.
 Matchpoint son torneos de vóley playa: deporte, energía y competencia, con la estética
-de un **marcador en vivo**. Producto de Miralab.
+de un **marcador en vivo**.
 
 Código fuente de los tokens: `lib/theme/tokens.ts` (espaciado, radios, tipos, movimiento),
 `constants/Colors.ts` (neutros) y `lib/theme/colors.ts` (acentos por tema).

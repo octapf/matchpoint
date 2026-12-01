@@ -394,7 +394,7 @@
     "firstNamePlaceholder": "Your first name",
     "lastNamePlaceholder": "Your last name",
     "usernamePlaceholder": "e.g. tavo_beach",
-    "matchpointBy": "Matchpoint by Miralab",
+    "matchpointBy": "Matchpoint",
     "openAdmin": "Admin dashboard",
     "myData": "My details",
     "phoneVisibleLabel": "Show phone on profile",
@@ -841,7 +841,7 @@
     "tagline": "Beach volleyball tournaments"
   },
   "footer": {
-    "copyright": "© 2026 Miralab"
+    "copyright": "© 2026 Matchpoint"
   },
   "settings": {
     "language": "Language",

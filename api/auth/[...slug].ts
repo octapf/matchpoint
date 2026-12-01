@@ -239,7 +239,7 @@ async function handleSignup(req: VercelRequest, body: Record<string, unknown>, r
         <p style="color:#e5e5e5;">Hola ${firstName},</p>
         <p style="color:#a3a3a3;">Hacé click para confirmar tu cuenta en Matchpoint.</p>
         <a href="${verifyUrl}" style="display:inline-block;background:#fbbf24;color:#000;padding:14px 28px;border-radius:50px;text-decoration:none;font-weight:bold;">Verificar email</a>
-        <p style="color:#737373;font-size:12px;margin-top:24px;">© 2026 Miralab</p>
+        <p style="color:#737373;font-size:12px;margin-top:24px;">© 2026 Matchpoint</p>
       </div>`,
     });
   }
@@ -353,7 +353,7 @@ async function handleForgotPassword(req: VercelRequest, body: Record<string, unk
             Reset Password
           </a>
           <p style="color:#737373;font-size:13px;">This link expires in 1 hour. If you didn't request this, ignore this email.</p>
-          <p style="color:#737373;font-size:12px;margin-top:24px;">© 2026 Miralab</p>
+          <p style="color:#737373;font-size:12px;margin-top:24px;">© 2026 Matchpoint</p>
         </div>
       `,
     });

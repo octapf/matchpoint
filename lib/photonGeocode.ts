@@ -111,7 +111,7 @@ async function fetchPhotonOnce(
   const res = await fetch(`${PHOTON_API}?${params.toString()}`, {
     headers: {
       Accept: 'application/json',
-      'User-Agent': 'Matchpoint/1.0 (venue search; https://matchpoint.miralab.ar)',
+      'User-Agent': 'Matchpoint/1.0 (venue search; https://matchpoint.frangipani.dev)',
     },
   });
   if (!res.ok) return [];
